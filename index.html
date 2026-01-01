@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<!-- Hello Visitor! Welcome to my New Year 2026 website.
+I have created this website to wish you a very Happy New Year 2026.
+
+Happy New Year 2026! hai Jao maze karo 
+
+One 2 ka 4
+four 2 ka 1
+
+Name Anubhav
+Zila ==> mahrajganj
+PinCode ==> 273164
+House No.==> 82
+sar pe haath rab ka 
+Aur haat mein 786
+ -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="new-year-favicon-2026.jpg">
+    <link rel="apple-touch-icon" href="new-year-favicon-2026.jpg">
+    <link rel="stylesheet" href="style.css">
+    <!-- SEO Meta Tags -->
+    <title>Happy New Year 2026 - Interactive Celebration with Fireworks & Wishes</title>
+    <meta name="description" content="Wishing you a very Happy New Year 2026 — make your wishes and feel the magic! ✨🎉">
+    <meta name="keywords" content="New Year 2026, Happy New Year, Celebration, Fireworks, Wishes, Resolutions, Fortune Cookie, Interactive, Festive, Party, Countdown">
+    <meta name="author" content="Anubhav">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <link rel="canonical" href="https://13anubhav.github.io/happy-new-year-2026/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://13anubhav.github.io/happy-new-year-2026/">
+    <meta property="og:title" content="Happy New Year 2026 - Interactive Celebration">
+    <meta property="og:description" content="Wishing you a very Happy New Year 2026 — make your wishes and feel the magic! ✨🎉 Make your New Year wishes come true!">
+    <meta property="og:image" content="https://13anubhav.github.io/happy-new-year-2026/Anubhav-new-year-2026.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Happy New Year 2026 Celebration">
+    <meta property="og:site_name" content="Happy New Year 2026">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://13anubhav.github.io/happy-new-year-2026/">
+    <meta name="twitter:title" content="Happy New Year 2026 - Interactive Celebration">
+    <meta name="twitter:description" content="Wishing you a very Happy New Year 2026 — make your wishes and feel the magic! ✨🎉">
+    <meta name="twitter:image" content="https://13anubhav.github.io/happy-new-year-2026/Anubhav-new-year-2026.jpg">
+    <meta name="twitter:image:alt" content="Happy New Year 2026 Celebration">
+    <meta name="twitter:creator" content="@13anubhav">
+    <meta name="twitter:site" content="@13anubhav">
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="theme-color" content="#d4af37">
+    <meta name="msapplication-TileColor" content="#d4af37">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Happy New Year 2026">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Happy New Year 2026",
+        "description": "Interactive New Year 2026 celebration website with fireworks, wishes, resolutions, and festive music",
+        "url": "https://13anubhav.github.io/happy-new-year-2026/",
+        "author": {
+            "@type": "Person",
+            "name": "Anubhav"
+        },
+        "image": "https://13anubhav.github.io/happy-new-year-2026/Anubhav-new-year-2026.jpg",
+        "publisher": {
+            "@type": "Person",
+            "name": "Anubhav"
+        },
+        "datePublished": "2025-12-31",
+        "dateModified": "2025-12-31",
+        "inLanguage": "en-US"
+    }
+    </script>
+    
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="stars" id="starsContainer"></div>
+        
+        <div class="hero-card">
+            <h1 class="hero-title" id="mainTitle">2026</h1>
+            <h2 class="hero-subtitle">Happy New Year</h2>
+            <p class="hero-message">May this year bring you new joy, new adventures, and endless opportunities. Let's step into 2026 with hope in our hearts and magic in our eyes.</p>
+            
+            <div class="button-group">
+                <button class="hero-btn btn-celebrate" id="celebrateBtn">
+                    <span>🎁</span> CELEBRATE
+                </button>
+                <button class="hero-btn btn-wish" id="makeWishBtn">
+                    <span>✨</span> MAKE A WISH
+                </button>
+            </div>
+
+            <div class="countdown-section">
+                <div class="countdown" id="countdown">
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="days">00</span>
+                        <span class="countdown-label">Days</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="hours">00</span>
+                        <span class="countdown-label">Hours</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="minutes">00</span>
+                        <span class="countdown-label">Minutes</span>
+                    </div>
+                    <div class="countdown-item">
+                        <span class="countdown-value" id="seconds">00</span>
+                        <span class="countdown-label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Wish Wall Section -->
+    <section class="section" id="wishSection">
+        <h2 class="section-title">✨ Make A Wish ✨</h2>
+        
+        <div class="wish-form">
+            <input type="text" id="wishInput" class="wish-input" placeholder="What's your wish for 2026?" maxlength="100">
+            <button class="submit-btn" id="submitWish">Cast Your Wish</button>
+        </div>
+
+        <div class="wishes-display" id="wishesDisplay"></div>
+    </section>
+
+    <!-- Resolution Generator -->
+    <section class="section" id="resolutionSection">
+        <h2 class="section-title">🎯 Resolution Generator 🎯</h2>
+        
+        <div class="generator-box">
+            <div class="resolution-display" id="resolutionText">
+                Click below to generate your New Year's resolution!
+            </div>
+            <button class="generate-btn" id="generateBtn">Generate Resolution</button>
+        </div>
+    </section>
+
+    <!-- Fortune Cookie -->
+    <section class="section" id="fortuneSection">
+        <h2 class="section-title">🥠 Your 2026 Fortune 🥠</h2>
+        
+        <div class="fortune-container">
+            <div class="fortune-cookie" id="fortuneCookie">
+                <svg class="cookie-svg" viewBox="0 0 200 200">
+                    <defs>
+                        <linearGradient id="cookieGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#d4af37;stop-opacity:1" />
+                            <stop offset="50%" style="stop-color:#f4e5b0;stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:#d4af37;stop-opacity:1" />
+                        </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="80" fill="url(#cookieGradient)" />
+                    <path d="M 60 100 Q 100 130 140 100" stroke="#b8941f" stroke-width="3" fill="none" />
+                    <circle cx="80" cy="85" r="4" fill="#b8941f" />
+                    <circle cx="120" cy="85" r="4" fill="#b8941f" />
+                    <circle cx="100" cy="70" r="4" fill="#b8941f" />
+                </svg>
+            </div>
+            <p style="font-size: 1.1rem; opacity: 0.7; color: #cccccc;">Click the fortune cookie!</p>
+            <div class="fortune-text" id="fortuneText"></div>
+        </div>
+    </section>
+
+    <!-- Music Player -->
+    <div class="music-player" id="musicPlayer">
+        <div class="player-header">
+            <span class="player-title">🎵</span>
+            <button class="minimize-btn" id="minimizeBtn">−</button>
+        </div>
+        
+        <div class="player-content" id="playerContent">
+            <div class="song-info">
+                <div class="song-title">New Year Celebration</div>
+                <div class="song-artist">Festive Music</div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="time-display">
+                    <span id="currentTime">0:00</span>
+                    <span id="totalTime">0:00</span>
+                </div>
+            </div>
+
+            <div class="player-controls">
+                <button class="control-btn" id="prevBtn">⏮</button>
+                <button class="control-btn play-btn" id="playBtn">▶</button>
+                <button class="control-btn" id="nextBtn">⏭</button>
+            </div>
+
+            <div class="volume-control">
+                <span class="volume-icon">🔊</span>
+                <div class="volume-slider" id="volumeSlider">
+                    <div class="volume-fill" id="volumeFill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <img src="Anubhav-new-year-2026.jpg" alt="Anubhav" class="footer-image">
+            <div class="footer-credit">
+                <span class="highlight">Created by Anubhav</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Audio Element -->
+    <audio id="audioPlayer" preload="metadata">
+        <source src="anubhav-new-year-2026.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
